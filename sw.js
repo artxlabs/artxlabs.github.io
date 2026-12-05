@@ -1,12 +1,13 @@
 // ART DIRECTOR PRO service worker (hosted build only).
 // App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets and /thumbs/.
 // Model files from the free Hugging Face / jsDelivr CDNs are cached after first use so analysis works offline.
-const VERSION = '9.3.0';
+const VERSION = '9.4.0';
 const CACHE = `adp-v${VERSION}`;
 const RUNTIME = 'adp-models-v1';
 // AI sample thumbnails never change once published: cache-first in their own cache so app updates keep them.
 const THUMBS = 'adp-thumbs-v1';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon.svg'];
+const ONLINE = /^https:\/\/(en\.wikipedia\.org|www\.wikidata\.org|[^/]*\.wikimedia\.org|api\.openverse\.org)\//;
 const CDN = /^https:\/\/(cdn\.jsdelivr\.net|huggingface\.co|cdn-lfs[^/]*\.hf\.co|cas-bridge\.xethub\.hf\.co|[^/]*\.hf\.co)\//;
 
 self.addEventListener('install', (e) => {
@@ -59,6 +60,10 @@ self.addEventListener('fetch', (e) => {
     );
     return;
   }
+
+  // Online search (Wikipedia / Wikidata APIs) and their thumbnails: network-only, never intercepted or cached here,
+  // so the app's cross-origin fetches behave exactly as they would without a service worker.
+  if (ONLINE.test(req.url)) return;
 
   if (CDN.test(req.url)) {
     e.respondWith(
