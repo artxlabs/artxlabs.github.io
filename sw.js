@@ -1,9 +1,11 @@
 // ART DIRECTOR PRO service worker (hosted build only).
-// App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets.
+// App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets and /thumbs/.
 // Model files from the free Hugging Face / jsDelivr CDNs are cached after first use so analysis works offline.
-const VERSION = '9.2.0';
+const VERSION = '9.3.0';
 const CACHE = `adp-v${VERSION}`;
 const RUNTIME = 'adp-models-v1';
+// AI sample thumbnails never change once published: cache-first in their own cache so app updates keep them.
+const THUMBS = 'adp-thumbs-v1';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon.svg'];
 const CDN = /^https:\/\/(cdn\.jsdelivr\.net|huggingface\.co|cdn-lfs[^/]*\.hf\.co|cas-bridge\.xethub\.hf\.co|[^/]*\.hf\.co)\//;
 
@@ -24,7 +26,7 @@ self.addEventListener('message', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== RUNTIME).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== RUNTIME && k !== THUMBS).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -45,6 +47,12 @@ self.addEventListener('fetch', (e) => {
       return;
     }
     if (url.pathname.endsWith('/sw.js')) return;
+    if (url.pathname.includes('/thumbs/')) {
+      e.respondWith(
+        caches.open(THUMBS).then((c) => c.match(req).then((hit) => hit || fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; }))),
+      );
+      return;
+    }
     // Hashed assets never change: cache-first.
     e.respondWith(
       caches.match(req).then((hit) => hit || fetch(req).then((res) => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); } return res; })),
