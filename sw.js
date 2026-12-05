@@ -1,11 +1,13 @@
 // ART DIRECTOR PRO service worker (hosted build only).
 // App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets and /thumbs/.
 // Model files from the free Hugging Face / jsDelivr CDNs are cached after first use so analysis works offline.
-const VERSION = '9.4.0';
+const VERSION = '9.4.1';
 const CACHE = `adp-v${VERSION}`;
 const RUNTIME = 'adp-models-v1';
 // AI sample thumbnails never change once published: cache-first in their own cache so app updates keep them.
 const THUMBS = 'adp-thumbs-v1';
+// Link-preview image: network-only so a replaced og-image.jpg is never stuck in the asset cache. Crawlers do not run this worker.
+const PREVIEW = /\/og-image\.(jpe?g|png)$/;
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon.svg'];
 const ONLINE = /^https:\/\/(en\.wikipedia\.org|www\.wikidata\.org|[^/]*\.wikimedia\.org|api\.openverse\.org)\//;
 const CDN = /^https:\/\/(cdn\.jsdelivr\.net|huggingface\.co|cdn-lfs[^/]*\.hf\.co|cas-bridge\.xethub\.hf\.co|[^/]*\.hf\.co)\//;
@@ -48,6 +50,7 @@ self.addEventListener('fetch', (e) => {
       return;
     }
     if (url.pathname.endsWith('/sw.js')) return;
+    if (PREVIEW.test(url.pathname)) return;
     if (url.pathname.includes('/thumbs/')) {
       e.respondWith(
         caches.open(THUMBS).then((c) => c.match(req).then((hit) => hit || fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; }))),
