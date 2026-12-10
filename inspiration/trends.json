@@ -2,7 +2,7 @@
   "$schema": "https://kapiltelang.github.io/art-director-pro/inspiration/trends.schema.json",
   "version": 1,
   "generatedAt": "2026-12-07T22:30:00+05:30",
-  "expiresAt": "2026-12-14T22:30:00+05:30",
+  "expiresAt": "2026-12-18T12:00:00+05:30",
   "source": "x-public-posts",
   "window": { "from": "2026-12-04", "to": "2026-12-07" },
   "stats": { "postsScanned": 20, "postsUsed": 15, "distinctAuthors": 6, "minAuthorsPerTerm": 3, "note": "Seed from a 20-post sample search; the daily routine replaces it with a larger scan." },
