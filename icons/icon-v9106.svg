@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.25" cy="0.15" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <g transform="translate(47.295 345.824) scale(0.25664)"><g fill="#FFFFFF"><path transform="translate(0.00 0) scale(1 -1)" d="M325 11 312 98Q312 103 306 103H198Q192 103 192 98L180 11Q179 0 167 0H25Q12 0 15 13L160 689Q162 700 173 700H336Q347 700 349 689L493 13L494 9Q494 0 483 0H338Q326 0 325 11ZM218 231H285Q289 231 289 236L253 464Q252 468 250.0 468.0Q248 468 247 464L214 236Q214 231 218 231Z"/><path transform="translate(508.00 0) scale(1 -1)" d="M324 513Q331 507 330 498L307 357Q306 346 293 349Q279 353 268 353Q251 353 236 347Q218 341 206.5 322.0Q195 303 195 280V13Q195 8 191.5 4.5Q188 1 183 1H41Q36 1 32.5 4.5Q29 8 29 13V505Q29 510 32.5 513.5Q36 517 41 517H183Q188 517 191.5 513.5Q195 510 195 505V473Q195 469 196.5 468.5Q198 468 200 471Q227 524 281 524Q306 524 324 513Z"/><path transform="translate(844.00 0) scale(1 -1)" d="M272 402H221Q216 402 216 397V183Q216 160 225.5 151.0Q235 142 254 143H259Q264 143 267.5 139.5Q271 136 271 131V12Q271 7 267.5 3.5Q264 0 259 0H214Q136 0 96.5 24.0Q57 48 57 117V397Q57 402 52 402H20Q15 402 11.5 405.5Q8 409 8 414V505Q8 510 11.5 513.5Q15 517 20 517H52Q57 517 57 522V633Q57 638 60.5 641.5Q64 645 69 645H204Q209 645 212.5 641.5Q216 638 216 633V522Q216 517 221 517H272Q277 517 280.5 513.5Q284 510 284 505V414Q284 409 280.5 405.5Q277 402 272 402Z"/><g stroke="#FFFFFF" stroke-width="153.90" stroke-linecap="round" fill="none"><line x1="1240.95" y1="-623.05" x2="1535.05" y2="-76.95"/><line x1="1535.05" y1="-623.05" x2="1240.95" y2="-76.95"/></g></g></g>
+</svg>
