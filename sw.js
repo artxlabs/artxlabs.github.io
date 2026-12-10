@@ -1,15 +1,15 @@
 // ART DIRECTOR PRO service worker (hosted build only).
 // App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets and /thumbs/.
 // Model files from the free Hugging Face / jsDelivr CDNs are cached after first use so analysis works offline.
-const VERSION = '9.7.0';
+const VERSION = '9.8.1';
 const CACHE = `adp-v${VERSION}`;
 const RUNTIME = 'adp-models-v1';
 // AI sample thumbnails never change once published: cache-first in their own cache so app updates keep them.
 const THUMBS = 'adp-thumbs-v1';
 // Link-preview image: network-only so a replaced og-image.jpg is never stuck in the asset cache. Crawlers do not run this worker.
-const PREVIEW = /\/og-image\.(jpe?g|png)$/;
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon.svg'];
-const ONLINE = /^https:\/\/(en\.wikipedia\.org|www\.wikidata\.org|[^/]*\.wikimedia\.org|api\.openverse\.org|collectionapi\.metmuseum\.org|images\.metmuseum\.org|openaccess-api\.clevelandart\.org|openaccess-cdn\.clevelandart\.org|api\.datamuse\.com)\//;
+const PREVIEW = /\/og-image(-v\d+)?\.(jpe?g|png)$/;
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-v98-192.png', './icons/icon-v98-512.png', './icons/icon-v98.svg'];
+const ONLINE = /^https:\/\/(en\.wikipedia\.org|www\.wikidata\.org|[^/]*\.wikimedia\.org|api\.openverse\.org|collectionapi\.metmuseum\.org|images\.metmuseum\.org|openaccess-api\.clevelandart\.org|openaccess-cdn\.clevelandart\.org|api\.datamuse\.com|api\.vam\.ac\.uk|framemark\.vam\.ac\.uk|api\.smk\.dk|iip-thumb\.smk\.dk|data\.rijksmuseum\.nl|id\.rijksmuseum\.nl|images-api\.nasa\.gov|images-assets\.nasa\.gov|query\.wikidata\.org|www\.thecolorapi\.com)\//;
 const CDN = /^https:\/\/(cdn\.jsdelivr\.net|huggingface\.co|cdn-lfs[^/]*\.hf\.co|cas-bridge\.xethub\.hf\.co|[^/]*\.hf\.co)\//;
 
 self.addEventListener('install', (e) => {
@@ -50,6 +50,15 @@ self.addEventListener('fetch', (e) => {
       return;
     }
     if (url.pathname.endsWith('/sw.js')) return;
+    // v9.8: the daily trends feed changes every day: network-first, cached copy only when offline.
+    if (url.pathname.includes('/inspiration/')) {
+      e.respondWith(
+        fetch(req, { cache: 'no-store' })
+          .then((res) => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); } return res; })
+          .catch(() => caches.match(req).then((hit) => hit || new Response('{}', { status: 503, headers: { 'Content-Type': 'application/json' } }))),
+      );
+      return;
+    }
     if (PREVIEW.test(url.pathname)) return;
     if (url.pathname.includes('/thumbs/')) {
       e.respondWith(
