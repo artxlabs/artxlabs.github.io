@@ -156,16 +156,22 @@
   "moods": [],
   "challenges": [
     {
-      "name": "art challenge",
-      "authors": 20
+      "name": "Snow Art Challenge",
+      "prompt": "a quiet snowy winter scene with soft light and falling snow",
+      "authors": 7,
+      "weight": 0.35
     },
     {
-      "name": "snow art challenge",
-      "authors": 7
+      "name": "Eye Art Challenge",
+      "prompt": "an expressive close-up of an eye with rich detail and mood",
+      "authors": 4,
+      "weight": 0.2
     },
     {
-      "name": "eye art challenge",
-      "authors": 4
+      "name": "Christmas",
+      "prompt": "a festive Christmas scene with warm lights and cosy details",
+      "authors": 10,
+      "weight": 0.33
     }
   ],
   "avoid": [
