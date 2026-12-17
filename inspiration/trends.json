@@ -1,20 +1,178 @@
 {
-  "$schema": "https://kapiltelang.github.io/art-director-pro/inspiration/trends.schema.json",
+  "$schema": "https://artxlabs.github.io/inspiration/trends.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-07T22:30:00+05:30",
-  "expiresAt": "2026-12-18T12:00:00+05:30",
+  "generatedAt": "2026-12-17T06:03:24+05:30",
+  "expiresAt": "2026-12-26T06:03:24+05:30",
   "source": "x-public-posts",
-  "window": { "from": "2026-12-04", "to": "2026-12-07" },
-  "stats": { "postsScanned": 20, "postsUsed": 15, "distinctAuthors": 6, "minAuthorsPerTerm": 3, "note": "Seed from a 20-post sample search; the daily routine replaces it with a larger scan." },
+  "window": {
+    "from": "2026-12-10",
+    "to": "2026-12-17"
+  },
+  "stats": {
+    "postsScanned": 197,
+    "postsUsed": 152,
+    "distinctAuthors": 128,
+    "minAuthorsPerTerm": 3,
+    "searches": 8
+  },
   "themes": [
-    { "id": "t1", "label": "painterly digital illustration", "kind": "style", "weight": 0.9, "authors": 6, "tags": ["digital art", "illustration"] },
-    { "id": "t2", "label": "character and anime art", "kind": "style", "weight": 0.55, "authors": 3, "mapsTo": ["style.animecel"], "tags": ["character", "anime"] }
+    {
+      "id": "t1",
+      "label": "digital art",
+      "kind": "medium",
+      "weight": 1,
+      "authors": 30
+    },
+    {
+      "id": "t2",
+      "label": "illustration",
+      "kind": "style",
+      "weight": 0.8,
+      "authors": 24
+    },
+    {
+      "id": "t3",
+      "label": "art challenge",
+      "kind": "subject",
+      "weight": 0.67,
+      "authors": 20
+    },
+    {
+      "id": "t4",
+      "label": "collage",
+      "kind": "medium",
+      "weight": 0.63,
+      "authors": 19
+    },
+    {
+      "id": "t5",
+      "label": "original characters",
+      "kind": "subject",
+      "weight": 0.37,
+      "authors": 11
+    },
+    {
+      "id": "t6",
+      "label": "christmas",
+      "kind": "subject",
+      "weight": 0.33,
+      "authors": 10
+    },
+    {
+      "id": "t7",
+      "label": "drawing",
+      "kind": "medium",
+      "weight": 0.33,
+      "authors": 10
+    },
+    {
+      "id": "t8",
+      "label": "snow",
+      "kind": "subject",
+      "weight": 0.2,
+      "authors": 6
+    },
+    {
+      "id": "t9",
+      "label": "sketch",
+      "kind": "medium",
+      "weight": 0.17,
+      "authors": 5
+    },
+    {
+      "id": "t10",
+      "label": "painting",
+      "kind": "medium",
+      "weight": 0.17,
+      "authors": 5
+    },
+    {
+      "id": "t11",
+      "label": "eye art challenge",
+      "kind": "subject",
+      "weight": 0.13,
+      "authors": 4
+    },
+    {
+      "id": "t12",
+      "label": "anime style",
+      "kind": "style",
+      "weight": 0.1,
+      "authors": 3
+    },
+    {
+      "id": "t13",
+      "label": "fan art",
+      "kind": "style",
+      "weight": 0.13,
+      "authors": 4
+    },
+    {
+      "id": "t14",
+      "label": "paper",
+      "kind": "medium",
+      "weight": 0.13,
+      "authors": 4
+    },
+    {
+      "id": "t15",
+      "label": "traditional art",
+      "kind": "medium",
+      "weight": 0.1,
+      "authors": 3
+    },
+    {
+      "id": "t16",
+      "label": "ink drawing",
+      "kind": "medium",
+      "weight": 0.1,
+      "authors": 3
+    },
+    {
+      "id": "t17",
+      "label": "doodle",
+      "kind": "style",
+      "weight": 0.1,
+      "authors": 3
+    },
+    {
+      "id": "t18",
+      "label": "stars and starlight",
+      "kind": "subject",
+      "weight": 0.1,
+      "authors": 3
+    },
+    {
+      "id": "t19",
+      "label": "flowers and botanicals",
+      "kind": "subject",
+      "weight": 0.1,
+      "authors": 3
+    }
   ],
   "styles": [],
   "colours": [],
   "lighting": [],
   "moods": [],
-  "challenges": [],
-  "avoid": ["named living artists", "real people", "brand names", "nsfw"],
+  "challenges": [
+    {
+      "name": "art challenge",
+      "authors": 20
+    },
+    {
+      "name": "snow art challenge",
+      "authors": 7
+    },
+    {
+      "name": "eye art challenge",
+      "authors": 4
+    }
+  ],
+  "avoid": [
+    "named living artists",
+    "real people",
+    "brand names",
+    "nsfw"
+  ],
   "notes": "Aggregated words only. No post text, handles, images or links are stored."
 }
