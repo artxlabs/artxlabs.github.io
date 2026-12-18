@@ -1,177 +1,239 @@
 {
   "$schema": "https://artxlabs.github.io/inspiration/trends.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-17T06:03:24+05:30",
-  "expiresAt": "2026-12-26T06:03:24+05:30",
-  "source": "x-public-posts",
+  "generatedAt": "2026-12-18T19:36:40+05:30",
+  "expiresAt": "2026-12-21T19:36:40+05:30",
+  "source": "bluesky-mastodon-public",
   "window": {
-    "from": "2026-12-10",
-    "to": "2026-12-17"
+    "from": "2026-12-16",
+    "to": "2026-12-18"
   },
   "stats": {
-    "postsScanned": 197,
-    "postsUsed": 152,
-    "distinctAuthors": 128,
+    "postsScanned": 789,
+    "postsUsed": 699,
+    "distinctAuthors": 443,
     "minAuthorsPerTerm": 3,
-    "searches": 8
+    "searches": 19
   },
   "themes": [
     {
       "id": "t1",
-      "label": "digital art",
+      "label": "illustration",
       "kind": "medium",
-      "weight": 1,
-      "authors": 30
+      "weight": 0.3,
+      "authors": 118
     },
     {
       "id": "t2",
-      "label": "illustration",
-      "kind": "style",
-      "weight": 0.8,
-      "authors": 24
+      "label": "original characters",
+      "kind": "subject",
+      "weight": 0.3,
+      "authors": 35
     },
     {
       "id": "t3",
-      "label": "art challenge",
-      "kind": "subject",
-      "weight": 0.67,
-      "authors": 20
+      "label": "digital art",
+      "kind": "medium",
+      "weight": 0.29,
+      "authors": 115
     },
     {
       "id": "t4",
-      "label": "collage",
-      "kind": "medium",
-      "weight": 0.63,
-      "authors": 19
+      "label": "fantasy worlds",
+      "kind": "subject",
+      "weight": 0.2,
+      "authors": 24
     },
     {
       "id": "t5",
-      "label": "original characters",
+      "label": "abstract shapes",
       "kind": "subject",
-      "weight": 0.37,
-      "authors": 11
+      "weight": 0.18,
+      "authors": 21
     },
     {
       "id": "t6",
       "label": "christmas",
       "kind": "subject",
-      "weight": 0.33,
-      "authors": 10
+      "weight": 0.18,
+      "authors": 21
     },
     {
       "id": "t7",
-      "label": "drawing",
-      "kind": "medium",
-      "weight": 0.33,
-      "authors": 10
+      "label": "comic style",
+      "kind": "style",
+      "weight": 0.16,
+      "authors": 19
     },
     {
       "id": "t8",
-      "label": "snow",
-      "kind": "subject",
-      "weight": 0.2,
-      "authors": 6
+      "label": "collage",
+      "kind": "medium",
+      "weight": 0.15,
+      "authors": 58
     },
     {
       "id": "t9",
-      "label": "sketch",
-      "kind": "medium",
-      "weight": 0.17,
-      "authors": 5
+      "label": "fan art",
+      "kind": "style",
+      "weight": 0.15,
+      "authors": 18
     },
     {
       "id": "t10",
-      "label": "painting",
+      "label": "ink drawing",
       "kind": "medium",
-      "weight": 0.17,
-      "authors": 5
+      "weight": 0.14,
+      "authors": 16
     },
     {
       "id": "t11",
-      "label": "eye art challenge",
+      "label": "science fiction",
       "kind": "subject",
-      "weight": 0.13,
-      "authors": 4
+      "weight": 0.14,
+      "authors": 16
     },
     {
       "id": "t12",
-      "label": "anime style",
-      "kind": "style",
-      "weight": 0.1,
-      "authors": 3
+      "label": "books and libraries",
+      "kind": "subject",
+      "weight": 0.13,
+      "authors": 15
     },
     {
       "id": "t13",
-      "label": "fan art",
-      "kind": "style",
-      "weight": 0.13,
-      "authors": 4
+      "label": "drawing",
+      "kind": "medium",
+      "weight": 0.12,
+      "authors": 48
     },
     {
       "id": "t14",
-      "label": "paper",
-      "kind": "medium",
-      "weight": 0.13,
-      "authors": 4
+      "label": "cities and streets",
+      "kind": "subject",
+      "weight": 0.11,
+      "authors": 13
     },
     {
       "id": "t15",
-      "label": "traditional art",
-      "kind": "medium",
-      "weight": 0.1,
-      "authors": 3
+      "label": "flowers and botanicals",
+      "kind": "subject",
+      "weight": 0.11,
+      "authors": 13
     },
     {
       "id": "t16",
-      "label": "ink drawing",
-      "kind": "medium",
+      "label": "anime style",
+      "kind": "style",
       "weight": 0.1,
-      "authors": 3
+      "authors": 12
     },
     {
       "id": "t17",
-      "label": "doodle",
-      "kind": "style",
+      "label": "space travel",
+      "kind": "subject",
       "weight": 0.1,
-      "authors": 3
+      "authors": 12
     },
     {
       "id": "t18",
-      "label": "stars and starlight",
-      "kind": "subject",
-      "weight": 0.1,
-      "authors": 3
+      "label": "sketch",
+      "kind": "medium",
+      "weight": 0.09,
+      "authors": 36
     },
     {
       "id": "t19",
-      "label": "flowers and botanicals",
+      "label": "red",
+      "kind": "colour",
+      "weight": 0.09,
+      "authors": 11
+    },
+    {
+      "id": "t20",
+      "label": "festive holidays",
       "kind": "subject",
-      "weight": 0.1,
-      "authors": 3
+      "weight": 0.09,
+      "authors": 11
+    },
+    {
+      "id": "t21",
+      "label": "ocean and sea",
+      "kind": "subject",
+      "weight": 0.09,
+      "authors": 11
+    },
+    {
+      "id": "t22",
+      "label": "portraits",
+      "kind": "subject",
+      "weight": 0.08,
+      "authors": 10
+    },
+    {
+      "id": "t23",
+      "label": "doodle",
+      "kind": "style",
+      "weight": 0.08,
+      "authors": 10
+    },
+    {
+      "id": "t24",
+      "label": "dragons",
+      "kind": "subject",
+      "weight": 0.08,
+      "authors": 10
+    },
+    {
+      "id": "t25",
+      "label": "cute characters",
+      "kind": "subject",
+      "weight": 0.08,
+      "authors": 9
+    },
+    {
+      "id": "t26",
+      "label": "snow",
+      "kind": "subject",
+      "weight": 0.08,
+      "authors": 9
+    },
+    {
+      "id": "t27",
+      "label": "animals and wildlife",
+      "kind": "subject",
+      "weight": 0.08,
+      "authors": 9
+    },
+    {
+      "id": "t28",
+      "label": "photography",
+      "kind": "medium",
+      "weight": 0.07,
+      "authors": 27
+    },
+    {
+      "id": "t29",
+      "label": "sun and sunshine",
+      "kind": "subject",
+      "weight": 0.07,
+      "authors": 8
+    },
+    {
+      "id": "t30",
+      "label": "sky and clouds",
+      "kind": "subject",
+      "weight": 0.07,
+      "authors": 8
     }
   ],
-  "styles": [],
-  "colours": [],
-  "lighting": [],
-  "moods": [],
   "challenges": [
     {
-      "name": "Snow Art Challenge",
-      "prompt": "a quiet snowy winter scene with soft light and falling snow",
+      "name": "Portrait Art Challenge",
+      "prompt": "an imaginative artwork inspired by portrait",
+      "tag": "#portraitchallenge",
       "authors": 7,
-      "weight": 0.35
-    },
-    {
-      "name": "Eye Art Challenge",
-      "prompt": "an expressive close-up of an eye with rich detail and mood",
-      "authors": 4,
-      "weight": 0.2
-    },
-    {
-      "name": "Christmas",
-      "prompt": "a festive Christmas scene with warm lights and cosy details",
-      "authors": 10,
-      "weight": 0.33
+      "weight": 1
     }
   ],
   "avoid": [
