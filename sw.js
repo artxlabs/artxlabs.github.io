@@ -2,7 +2,7 @@
 // App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets and /thumbs/.
 // Model files from the free Hugging Face / jsDelivr CDNs are cached after first use so analysis works offline.
 const VERSION = '10.2.0';
-const CACHE = `adp-v${VERSION}-95f146f6ee`;
+const CACHE = `adp-v${VERSION}-14c78edf1b`;
 const RUNTIME = 'adp-models-v1';
 // AI sample thumbnails never change once published: cache-first in their own cache so app updates keep them.
 const THUMBS = 'adp-thumbs-v2';
