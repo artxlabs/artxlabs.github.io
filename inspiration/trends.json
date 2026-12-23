@@ -1,17 +1,17 @@
 {
   "$schema": "https://artxlabs.github.io/inspiration/trends.schema.json",
   "version": 1,
-  "generatedAt": "2026-12-23T11:23:58+05:30",
-  "expiresAt": "2026-12-26T11:23:58+05:30",
+  "generatedAt": "2026-12-23T13:25:34+05:30",
+  "expiresAt": "2026-12-26T13:25:34+05:30",
   "source": "bluesky-mastodon-rss-public",
   "window": {
     "from": "2026-12-21",
     "to": "2026-12-23"
   },
   "stats": {
-    "postsScanned": 1805,
-    "postsUsed": 1686,
-    "distinctAuthors": 971,
+    "postsScanned": 1812,
+    "postsUsed": 1700,
+    "distinctAuthors": 974,
     "minAuthorsPerTerm": 3,
     "searches": 46
   },
@@ -20,231 +20,231 @@
       "id": "t1",
       "label": "3D render",
       "kind": "style",
-      "weight": 0.59,
+      "weight": 0.63,
       "authors": 114
     },
     {
       "id": "t2",
-      "label": "original characters",
-      "kind": "subject",
-      "weight": 0.52,
-      "authors": 100
-    },
-    {
-      "id": "t3",
       "label": "generative art",
       "kind": "style",
-      "weight": 0.48,
+      "weight": 0.51,
       "authors": 92
     },
     {
-      "id": "t4",
+      "id": "t3",
       "label": "character design",
       "kind": "style",
-      "weight": 0.45,
-      "authors": 87
+      "weight": 0.47,
+      "authors": 86
+    },
+    {
+      "id": "t4",
+      "label": "original characters",
+      "kind": "subject",
+      "weight": 0.47,
+      "authors": 85
     },
     {
       "id": "t5",
       "label": "pixel art",
       "kind": "style",
-      "weight": 0.4,
-      "authors": 78
+      "weight": 0.46,
+      "authors": 83
     },
     {
       "id": "t6",
       "label": "concept art",
       "kind": "style",
-      "weight": 0.39,
-      "authors": 76
+      "weight": 0.43,
+      "authors": 79
     },
     {
       "id": "t7",
       "label": "fantasy worlds",
       "kind": "subject",
-      "weight": 0.35,
-      "authors": 68
+      "weight": 0.34,
+      "authors": 62
     },
     {
       "id": "t8",
       "label": "christmas",
       "kind": "subject",
-      "weight": 0.27,
-      "authors": 52
+      "weight": 0.31,
+      "authors": 57
     },
     {
       "id": "t9",
       "label": "architecture and buildings",
       "kind": "subject",
-      "weight": 0.21,
+      "weight": 0.22,
       "authors": 40
     },
     {
       "id": "t10",
       "label": "surreal",
       "kind": "style",
-      "weight": 0.2,
-      "authors": 39
+      "weight": 0.22,
+      "authors": 40
     },
     {
       "id": "t11",
       "label": "fan art",
       "kind": "style",
-      "weight": 0.19,
-      "authors": 37
+      "weight": 0.16,
+      "authors": 30
     },
     {
       "id": "t12",
       "label": "winter",
       "kind": "subject",
       "weight": 0.16,
-      "authors": 30
+      "authors": 29
     },
     {
       "id": "t13",
-      "label": "animals and wildlife",
+      "label": "space travel",
       "kind": "subject",
       "weight": 0.15,
       "authors": 28
     },
     {
       "id": "t14",
-      "label": "space travel",
+      "label": "animals and wildlife",
       "kind": "subject",
-      "weight": 0.13,
-      "authors": 26
+      "weight": 0.14,
+      "authors": 25
     },
     {
       "id": "t15",
-      "label": "science fiction",
+      "label": "cities and streets",
       "kind": "subject",
       "weight": 0.13,
-      "authors": 26
+      "authors": 24
     },
     {
       "id": "t16",
-      "label": "anime style",
-      "kind": "style",
+      "label": "science fiction",
+      "kind": "subject",
       "weight": 0.13,
-      "authors": 26
+      "authors": 24
     },
     {
       "id": "t17",
-      "label": "digital art",
-      "kind": "medium",
-      "weight": 0.12,
-      "authors": 193
+      "label": "abstract shapes",
+      "kind": "subject",
+      "weight": 0.13,
+      "authors": 23
     },
     {
       "id": "t18",
-      "label": "cities and streets",
-      "kind": "subject",
-      "weight": 0.12,
+      "label": "anime style",
+      "kind": "style",
+      "weight": 0.13,
       "authors": 23
     },
     {
       "id": "t19",
-      "label": "red",
-      "kind": "colour",
-      "weight": 0.11,
-      "authors": 22
+      "label": "portraits",
+      "kind": "subject",
+      "weight": 0.13,
+      "authors": 23
     },
     {
       "id": "t20",
-      "label": "abstract shapes",
-      "kind": "subject",
-      "weight": 0.11,
-      "authors": 22
+      "label": "ink drawing",
+      "kind": "medium",
+      "weight": 0.13,
+      "authors": 23
     },
     {
       "id": "t21",
-      "label": "dragons",
-      "kind": "subject",
-      "weight": 0.11,
-      "authors": 22
+      "label": "digital art",
+      "kind": "medium",
+      "weight": 0.12,
+      "authors": 182
     },
     {
       "id": "t22",
-      "label": "portraits",
+      "label": "sky and clouds",
       "kind": "subject",
-      "weight": 0.11,
-      "authors": 21
+      "weight": 0.12,
+      "authors": 22
     },
     {
       "id": "t23",
-      "label": "comic style",
-      "kind": "style",
-      "weight": 0.11,
-      "authors": 21
+      "label": "dragons",
+      "kind": "subject",
+      "weight": 0.12,
+      "authors": 22
     },
     {
       "id": "t24",
-      "label": "sky and clouds",
+      "label": "ocean and sea",
       "kind": "subject",
       "weight": 0.11,
-      "authors": 21
+      "authors": 20
     },
     {
       "id": "t25",
-      "label": "snow",
-      "kind": "subject",
-      "weight": 0.1,
+      "label": "red",
+      "kind": "colour",
+      "weight": 0.11,
       "authors": 20
     },
     {
       "id": "t26",
-      "label": "cats",
-      "kind": "subject",
-      "weight": 0.1,
-      "authors": 19
+      "label": "comic style",
+      "kind": "style",
+      "weight": 0.11,
+      "authors": 20
     },
     {
       "id": "t27",
-      "label": "ink drawing",
-      "kind": "medium",
-      "weight": 0.1,
-      "authors": 19
+      "label": "festive holidays",
+      "kind": "subject",
+      "weight": 0.11,
+      "authors": 20
     },
     {
       "id": "t28",
+      "label": "illustration",
+      "kind": "medium",
+      "weight": 0.1,
+      "authors": 157
+    },
+    {
+      "id": "t29",
       "label": "books and libraries",
       "kind": "subject",
       "weight": 0.1,
       "authors": 19
     },
     {
-      "id": "t29",
-      "label": "illustration",
-      "kind": "medium",
-      "weight": 0.09,
-      "authors": 148
-    },
-    {
       "id": "t30",
       "label": "music",
       "kind": "subject",
-      "weight": 0.09,
-      "authors": 18
+      "weight": 0.1,
+      "authors": 19
     }
   ],
   "challenges": [
     {
-      "name": "Generative Art Challenge",
-      "prompt": "generative abstract art, flowing algorithmic lines",
-      "authors": 92,
+      "name": "Character Design Art Challenge",
+      "prompt": "bold character design sheet, expressive pose",
+      "authors": 86,
       "weight": 1
+    },
+    {
+      "name": "Original Characters Art Challenge",
+      "prompt": "original character, bold silhouette, unique costume",
+      "authors": 85,
+      "weight": 0.99
     },
     {
       "name": "Pixel Art Challenge",
       "prompt": "charming pixel art scene, limited palette, crisp pixels",
-      "authors": 78,
-      "weight": 0.85
-    },
-    {
-      "name": "Concept Art Challenge",
-      "prompt": "epic concept art vista, dramatic scale, atmospheric light",
-      "authors": 76,
-      "weight": 0.83
+      "authors": 83,
+      "weight": 0.97
     }
   ],
   "colours": [
@@ -253,7 +253,7 @@
       "label": "red",
       "kind": "colour",
       "weight": 1,
-      "authors": 22,
+      "authors": 20,
       "hex": [
         "#C8282E"
       ]
@@ -262,7 +262,7 @@
       "id": "c2",
       "label": "blue",
       "kind": "colour",
-      "weight": 0.59,
+      "weight": 0.65,
       "authors": 13,
       "hex": [
         "#1F5FBF"
@@ -270,101 +270,80 @@
     },
     {
       "id": "c3",
-      "label": "gold",
-      "kind": "colour",
-      "weight": 0.45,
-      "authors": 10,
-      "hex": [
-        "#D4AF37"
-      ]
-    },
-    {
-      "id": "c4",
       "label": "green",
       "kind": "colour",
-      "weight": 0.45,
-      "authors": 10,
+      "weight": 0.65,
+      "authors": 13,
       "hex": [
         "#2E8B57"
       ]
     },
     {
-      "id": "c5",
-      "label": "black and white",
+      "id": "c4",
+      "label": "gold",
       "kind": "colour",
-      "weight": 0.32,
-      "authors": 7,
+      "weight": 0.45,
+      "authors": 9,
       "hex": [
-        "#111111",
-        "#FFFFFF"
+        "#D4AF37"
       ]
+    },
+    {
+      "id": "c5",
+      "label": "colourful",
+      "kind": "colour",
+      "weight": 0.35,
+      "authors": 7
     },
     {
       "id": "c6",
       "label": "yellow",
       "kind": "colour",
-      "weight": 0.32,
-      "authors": 7,
+      "weight": 0.3,
+      "authors": 6,
       "hex": [
         "#F4D03F"
       ]
     },
     {
       "id": "c7",
-      "label": "colourful",
+      "label": "black and white",
       "kind": "colour",
-      "weight": 0.32,
-      "authors": 7
+      "weight": 0.3,
+      "authors": 6,
+      "hex": [
+        "#111111",
+        "#FFFFFF"
+      ]
     },
     {
       "id": "c8",
-      "label": "pink",
-      "kind": "colour",
-      "weight": 0.27,
-      "authors": 6,
-      "hex": [
-        "#F4A6C1"
-      ]
-    },
-    {
-      "id": "c9",
-      "label": "orange",
-      "kind": "colour",
-      "weight": 0.18,
-      "authors": 4,
-      "hex": [
-        "#F28C28"
-      ]
-    },
-    {
-      "id": "c10",
       "label": "purple",
       "kind": "colour",
-      "weight": 0.18,
-      "authors": 4,
+      "weight": 0.3,
+      "authors": 6,
       "hex": [
         "#7B4BB7"
       ]
     },
     {
-      "id": "c11",
-      "label": "silver",
+      "id": "c9",
+      "label": "pink",
       "kind": "colour",
-      "weight": 0.18,
-      "authors": 4,
+      "weight": 0.25,
+      "authors": 5,
       "hex": [
-        "#C0C0C0"
+        "#F4A6C1"
       ]
     },
     {
-      "id": "c12",
-      "label": "monochrome",
+      "id": "c10",
+      "label": "silver",
       "kind": "colour",
-      "weight": 0.14,
-      "authors": 3,
+      "weight": 0.2,
+      "authors": 4,
       "hex": [
-        "#111111",
-        "#FFFFFF"
+        "#C0C0C0"
       ]
     }
   ],
