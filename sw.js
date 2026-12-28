@@ -1,8 +1,8 @@
 // ART DIRECTOR PRO service worker (hosted build only).
 // App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets and /thumbs/.
 // Model files from the free Hugging Face / jsDelivr CDNs are cached after first use so analysis works offline.
-const VERSION = '10.4.3';
-const CACHE = `adp-v${VERSION}-623c9e30a0`;
+const VERSION = '10.4.4';
+const CACHE = `adp-v${VERSION}-7ffbd5ba44`;
 const RUNTIME = 'adp-models-v1';
 // AI sample thumbnails never change once published: cache-first in their own cache so app updates keep them.
 const THUMBS = 'adp-thumbs-v2';
