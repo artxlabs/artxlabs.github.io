@@ -1,8 +1,8 @@
 // ART DIRECTOR PRO service worker (hosted build only).
 // App shell: network-first for navigations (a fresh index on every online launch), cache-first for hashed assets and /thumbs/.
 // Model files from the free Hugging Face / jsDelivr CDNs are cached after first use so analysis works offline.
-const VERSION = '10.6.0';
-const CACHE = `adp-v${VERSION}-52a74b507b`;
+const VERSION = '10.6.1';
+const CACHE = `adp-v${VERSION}-a39d90aca2`;
 const RUNTIME = 'adp-models-v1';
 // AI sample thumbnails never change once published: cache-first in their own cache so app updates keep them.
 const THUMBS = 'adp-thumbs-v2';
@@ -26,10 +26,61 @@ self.addEventListener('message', (e) => {
   if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
+// Replaced thumbnails: drop only these cached copies once, so returning users get the new images.
+const REPLACED_THUMBS = [
+  {
+    marker: './thumbs/preset/__replaced-10.6.1',
+    paths: [
+      "/thumbs/preset/scheme.acidartdeco.webp",
+      "/thumbs/preset/scheme.arcademandala.webp",
+      "/thumbs/preset/scheme.auroraglass.webp",
+      "/thumbs/preset/scheme.biolumpapercut.webp",
+      "/thumbs/preset/scheme.chromecandy.webp",
+      "/thumbs/preset/scheme.fluorlinocut.webp",
+      "/thumbs/preset/scheme.hallucinriso.webp",
+      "/thumbs/preset/scheme.holobauhaus.webp",
+      "/thumbs/preset/scheme.iridcoral.webp",
+      "/thumbs/preset/scheme.kaleidmosaicnoir.webp",
+      "/thumbs/preset/scheme.neonbatik.webp",
+      "/thumbs/preset/scheme.neonspacefolk.webp",
+      "/thumbs/preset/scheme.opartfolk.webp",
+      "/thumbs/preset/scheme.psychmoss.webp",
+      "/thumbs/preset/scheme.psychpapercollage.webp",
+      "/thumbs/preset/scheme.rainboworigami.webp",
+      "/thumbs/preset/scheme.sacredacid.webp",
+      "/thumbs/preset/scheme.stainedvortex.webp",
+      "/thumbs/preset/scheme.synthukiyoe.webp",
+      "/thumbs/preset/scheme.uvmushroomgothic.webp"
+],
+  },
+];
+async function refreshReplacedThumbs() {
+  const c = await caches.open(THUMBS);
+  for (const group of REPLACED_THUMBS) {
+    if (await c.match(group.marker)) continue;
+    const keys = await c.keys();
+    for (const req of keys) {
+      const path = new URL(req.url).pathname;
+      if (!group.paths.some((p) => path.endsWith(p))) continue;
+      try {
+        const res = await fetch(req, { cache: 'reload' });
+        if (res.ok) await c.put(req, res);
+        else await c.delete(req);
+      } catch (_) {
+        // Offline: keep the previous copy so the thumbnail still works, and retry on the next activation.
+        return;
+      }
+    }
+    await c.put(group.marker, new Response('done'));
+  }
+}
+
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== RUNTIME && k !== THUMBS).map((k) => caches.delete(k))))
+      .then(() => refreshReplacedThumbs())
+      .catch(() => undefined)
       .then(() => self.clients.claim()),
   );
 });
