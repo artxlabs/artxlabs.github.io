@@ -1,17 +1,17 @@
 {
   "$schema": "https://artxlabs.github.io/inspiration/trends.schema.json",
   "version": 1,
-  "generatedAt": "2027-01-01T12:13:38+05:30",
-  "expiresAt": "2027-01-04T12:13:38+05:30",
+  "generatedAt": "2027-01-01T14:27:06+05:30",
+  "expiresAt": "2027-01-04T14:27:06+05:30",
   "source": "bluesky-mastodon-rss-public",
   "window": {
     "from": "2026-12-30",
     "to": "2027-01-01"
   },
   "stats": {
-    "postsScanned": 1804,
-    "postsUsed": 1665,
-    "distinctAuthors": 970,
+    "postsScanned": 1808,
+    "postsUsed": 1663,
+    "distinctAuthors": 944,
     "minAuthorsPerTerm": 3,
     "searches": 46
   },
@@ -20,104 +20,104 @@
       "id": "t1",
       "label": "new year",
       "kind": "subject",
-      "weight": 0.86,
-      "authors": 168
+      "weight": 0.91,
+      "authors": 172
     },
     {
       "id": "t2",
       "label": "3D render",
       "kind": "style",
-      "weight": 0.49,
-      "authors": 96
+      "weight": 0.5,
+      "authors": 94
     },
     {
       "id": "t3",
       "label": "original characters",
       "kind": "subject",
-      "weight": 0.48,
-      "authors": 94
+      "weight": 0.49,
+      "authors": 92
     },
     {
       "id": "t4",
       "label": "generative art",
       "kind": "style",
-      "weight": 0.46,
-      "authors": 90
+      "weight": 0.47,
+      "authors": 89
     },
     {
       "id": "t5",
       "label": "character design",
       "kind": "style",
-      "weight": 0.43,
-      "authors": 84
+      "weight": 0.45,
+      "authors": 85
     },
     {
       "id": "t6",
       "label": "concept art",
       "kind": "style",
-      "weight": 0.43,
+      "weight": 0.45,
       "authors": 84
     },
     {
       "id": "t7",
       "label": "pixel art",
       "kind": "style",
-      "weight": 0.34,
-      "authors": 67
+      "weight": 0.36,
+      "authors": 68
     },
     {
       "id": "t8",
       "label": "fantasy worlds",
       "kind": "subject",
-      "weight": 0.21,
-      "authors": 42
+      "weight": 0.24,
+      "authors": 46
     },
     {
       "id": "t9",
       "label": "surreal",
       "kind": "style",
       "weight": 0.21,
-      "authors": 41
+      "authors": 40
     },
     {
       "id": "t10",
-      "label": "science fiction",
+      "label": "architecture and buildings",
       "kind": "subject",
-      "weight": 0.19,
+      "weight": 0.2,
       "authors": 37
     },
     {
       "id": "t11",
-      "label": "architecture and buildings",
+      "label": "science fiction",
       "kind": "subject",
-      "weight": 0.19,
+      "weight": 0.2,
       "authors": 37
     },
     {
       "id": "t12",
-      "label": "fan art",
-      "kind": "style",
-      "weight": 0.18,
-      "authors": 36
-    },
-    {
-      "id": "t13",
       "label": "cities and streets",
       "kind": "subject",
       "weight": 0.16,
-      "authors": 31
-    },
-    {
-      "id": "t14",
-      "label": "animals and wildlife",
-      "kind": "subject",
-      "weight": 0.15,
       "authors": 30
     },
     {
-      "id": "t15",
+      "id": "t13",
+      "label": "animals and wildlife",
+      "kind": "subject",
+      "weight": 0.15,
+      "authors": 29
+    },
+    {
+      "id": "t14",
       "label": "abstract shapes",
       "kind": "subject",
+      "weight": 0.15,
+      "authors": 29
+    },
+    {
+      "id": "t15",
+      "label": "fan art",
+      "kind": "style",
       "weight": 0.15,
       "authors": 29
     },
@@ -125,27 +125,27 @@
       "id": "t16",
       "label": "comic style",
       "kind": "style",
-      "weight": 0.14,
-      "authors": 27
+      "weight": 0.15,
+      "authors": 29
     },
     {
       "id": "t17",
-      "label": "digital art",
-      "kind": "medium",
-      "weight": 0.12,
-      "authors": 196
+      "label": "books and libraries",
+      "kind": "subject",
+      "weight": 0.14,
+      "authors": 26
     },
     {
       "id": "t18",
-      "label": "anime style",
-      "kind": "style",
+      "label": "digital art",
+      "kind": "medium",
       "weight": 0.12,
-      "authors": 24
+      "authors": 188
     },
     {
       "id": "t19",
-      "label": "books and libraries",
-      "kind": "subject",
+      "label": "anime style",
+      "kind": "style",
       "weight": 0.12,
       "authors": 23
     },
@@ -158,17 +158,17 @@
     },
     {
       "id": "t21",
-      "label": "illustration",
-      "kind": "medium",
-      "weight": 0.1,
-      "authors": 156
+      "label": "sky and clouds",
+      "kind": "subject",
+      "weight": 0.11,
+      "authors": 20
     },
     {
       "id": "t22",
-      "label": "sky and clouds",
-      "kind": "subject",
+      "label": "illustration",
+      "kind": "medium",
       "weight": 0.1,
-      "authors": 20
+      "authors": 151
     },
     {
       "id": "t23",
@@ -181,50 +181,50 @@
       "id": "t24",
       "label": "ink drawing",
       "kind": "medium",
-      "weight": 0.09,
+      "weight": 0.1,
       "authors": 18
     },
     {
       "id": "t25",
-      "label": "ocean and sea",
+      "label": "portraits",
       "kind": "subject",
-      "weight": 0.09,
+      "weight": 0.1,
       "authors": 18
     },
     {
       "id": "t26",
-      "label": "portraits",
+      "label": "music",
       "kind": "subject",
       "weight": 0.09,
-      "authors": 18
+      "authors": 17
     },
     {
       "id": "t27",
-      "label": "nature",
+      "label": "ocean and sea",
       "kind": "subject",
       "weight": 0.09,
       "authors": 17
     },
     {
       "id": "t28",
-      "label": "music",
-      "kind": "subject",
-      "weight": 0.08,
-      "authors": 15
+      "label": "doodle",
+      "kind": "style",
+      "weight": 0.09,
+      "authors": 16
     },
     {
       "id": "t29",
-      "label": "snow",
-      "kind": "subject",
-      "weight": 0.07,
-      "authors": 14
+      "label": "red",
+      "kind": "colour",
+      "weight": 0.09,
+      "authors": 16
     },
     {
       "id": "t30",
-      "label": "blue",
-      "kind": "colour",
-      "weight": 0.07,
-      "authors": 14
+      "label": "trees and forests",
+      "kind": "subject",
+      "weight": 0.08,
+      "authors": 15
     }
   ],
   "challenges": [
@@ -238,92 +238,91 @@
     {
       "name": "New Year Art Challenge",
       "prompt": "a vivid new year scene with rich colour, atmosphere and",
-      "authors": 168,
+      "authors": 172,
       "weight": 1
     },
     {
       "name": "3D Render Art Challenge",
       "prompt": "playful 3D render, soft studio lighting, glossy materials",
-      "authors": 96,
-      "weight": 0.57
+      "authors": 94,
+      "weight": 0.55
     }
   ],
   "colours": [
     {
       "id": "c1",
-      "label": "blue",
+      "label": "red",
       "kind": "colour",
       "weight": 1,
-      "authors": 14,
+      "authors": 16,
       "hex": [
-        "#1F5FBF"
+        "#C8282E"
       ]
     },
     {
       "id": "c2",
-      "label": "red",
+      "label": "blue",
       "kind": "colour",
-      "weight": 0.86,
-      "authors": 12,
+      "weight": 0.94,
+      "authors": 15,
       "hex": [
-        "#C8282E"
+        "#1F5FBF"
       ]
     },
     {
       "id": "c3",
       "label": "green",
       "kind": "colour",
-      "weight": 0.71,
-      "authors": 10,
+      "weight": 0.56,
+      "authors": 9,
       "hex": [
         "#2E8B57"
       ]
     },
     {
       "id": "c4",
+      "label": "colourful",
+      "kind": "colour",
+      "weight": 0.5,
+      "authors": 8
+    },
+    {
+      "id": "c5",
       "label": "gold",
       "kind": "colour",
-      "weight": 0.71,
-      "authors": 10,
+      "weight": 0.5,
+      "authors": 8,
       "hex": [
         "#D4AF37"
       ]
     },
     {
-      "id": "c5",
-      "label": "colourful",
+      "id": "c6",
+      "label": "black and white",
       "kind": "colour",
-      "weight": 0.64,
-      "authors": 9
+      "weight": 0.38,
+      "authors": 6,
+      "hex": [
+        "#111111",
+        "#FFFFFF"
+      ]
     },
     {
-      "id": "c6",
+      "id": "c7",
       "label": "neon colours",
       "kind": "colour",
-      "weight": 0.5,
-      "authors": 7,
+      "weight": 0.38,
+      "authors": 6,
       "hex": [
         "#FF3FD8",
         "#39FF14"
       ]
     },
     {
-      "id": "c7",
-      "label": "pastel colours",
-      "kind": "colour",
-      "weight": 0.43,
-      "authors": 6,
-      "hex": [
-        "#FFD1DC",
-        "#B5EAD7",
-        "#C7CEEA"
-      ]
-    },
-    {
       "id": "c8",
       "label": "pink",
       "kind": "colour",
-      "weight": 0.36,
+      "weight": 0.31,
       "authors": 5,
       "hex": [
         "#F4A6C1"
@@ -331,129 +330,130 @@
     },
     {
       "id": "c9",
-      "label": "black and white",
-      "kind": "colour",
-      "weight": 0.36,
-      "authors": 5,
-      "hex": [
-        "#111111",
-        "#FFFFFF"
-      ]
-    },
-    {
-      "id": "c10",
       "label": "orange",
       "kind": "colour",
-      "weight": 0.29,
+      "weight": 0.25,
       "authors": 4,
       "hex": [
         "#F28C28"
       ]
     },
     {
-      "id": "c11",
-      "label": "silver",
+      "id": "c10",
+      "label": "pastel colours",
       "kind": "colour",
-      "weight": 0.21,
+      "weight": 0.25,
+      "authors": 4,
+      "hex": [
+        "#FFD1DC",
+        "#B5EAD7",
+        "#C7CEEA"
+      ]
+    },
+    {
+      "id": "c11",
+      "label": "indigo",
+      "kind": "colour",
+      "weight": 0.19,
       "authors": 3,
       "hex": [
-        "#C0C0C0"
+        "#4B0082"
       ]
     }
   ],
   "fusions": [
     {
       "id": "fusion-2027-01-01-1",
-      "name": "Mid-Century Isometric",
+      "name": "Mid-Century Surreal",
       "pair": [
         "1950s Mid-Century",
-        "Isometric Cutaway"
+        "Contemporary Surreal"
       ],
       "shape": "era",
-      "vibe": "1950s Mid-Century meets isometric cutaway: optimistic and crisp mood",
+      "vibe": "1950s Mid-Century meets contemporary surreal: optimistic and crisp mood",
       "palette": [
-        "#1F5FBF",
+        "#C8282E",
         "#2A6F7B",
         "#5C3D2E"
       ],
       "paletteLabel": "mustard, teal and walnut",
-      "style": "1950s mid-century modern illustration fused with isometric architectural cutaway",
-      "material": "clean gouache shapes and walnut grain combined with miniature precision cross-sections",
+      "style": "1950s mid-century modern illustration fused with contemporary surrealist staging",
+      "material": "clean gouache shapes and walnut grain combined with quiet impossible juxtapositions",
       "lighting": "warm crisp studio light",
       "mood": "optimistic and crisp",
       "source": "daily-web",
       "createdAt": "2027-01-01",
-      "recipe": "1950s mid-century modern illustration fused with isometric architectural cutaway, clean gouache shapes and walnut grain combined with miniature precision cross-sections, warm crisp studio light, mustard, teal and walnut palette (#1F5FBF, #2A6F7B, #5C3D2E), optimistic and crisp mood"
+      "recipe": "1950s mid-century modern illustration fused with contemporary surrealist staging, clean gouache shapes and walnut grain combined with quiet impossible juxtapositions, warm crisp studio light, mustard, teal and walnut palette (#C8282E, #2A6F7B, #5C3D2E), optimistic and crisp mood"
     },
     {
       "id": "fusion-2027-01-01-2",
-      "name": "Bauhaus Celery",
+      "name": "Deco Webster",
       "pair": [
-        "Celery & Chalk 2027",
-        "Bauhaus"
+        "Webster Green & Brass",
+        "Art Deco"
       ],
       "shape": "palette",
-      "vibe": "Celery & Chalk 2027 meets bauhaus: bold and functional mood",
+      "vibe": "Webster Green & Brass meets art deco: luxurious and bold mood",
       "palette": [
-        "#D8E2B8",
-        "#F4F2EA",
-        "#5B6E4F"
+        "#1F4736",
+        "#EDE7DA",
+        "#C79B4B"
       ],
-      "paletteLabel": "celery mist, chalk and moss",
-      "style": "fresh 2027 botanical colour study fused with functional bauhaus geometry",
-      "material": "matte chalk white and pale celery green combined with flat primary planes and compass curves",
-      "lighting": "even studio light",
-      "mood": "bold and functional",
+      "paletteLabel": "webster green, bone and brass",
+      "style": "deep botanical green and brushed brass fused with streamlined art deco symmetry",
+      "material": "rich forest pigment with warm brass accents combined with polished brass and lacquer inlay",
+      "lighting": "glamorous spotlight",
+      "mood": "luxurious and bold",
       "source": "daily-web",
       "createdAt": "2027-01-01",
-      "recipe": "fresh 2027 botanical colour study fused with functional bauhaus geometry, matte chalk white and pale celery green combined with flat primary planes and compass curves, even studio light, celery mist, chalk and moss palette (#D8E2B8, #F4F2EA, #5B6E4F), bold and functional mood"
+      "recipe": "deep botanical green and brushed brass fused with streamlined art deco symmetry, rich forest pigment with warm brass accents combined with polished brass and lacquer inlay, glamorous spotlight, webster green, bone and brass palette (#1F4736, #EDE7DA, #C79B4B), luxurious and bold mood"
     },
     {
       "id": "fusion-2027-01-01-3",
-      "name": "Cyanotype Comic",
+      "name": "Noir Cel",
       "pair": [
-        "Graphic Comic",
-        "Cyanotype"
+        "Anime Cel",
+        "Film Noir 35mm"
       ],
       "shape": "duo",
-      "vibe": "Graphic Comic meets cyanotype: nostalgic and delicate mood",
+      "vibe": "Anime Cel meets film noir 35mm: mysterious and moody mood",
       "palette": [
         "#C8282E",
-        "#4F86C6",
-        "#F7FBFF"
+        "#6E6E6E",
+        "#F2F2F2"
       ],
-      "paletteLabel": "prussian blue and white",
-      "style": "bold comic book art fused with sun-printed cyanotype",
-      "material": "expressive ink outlines and halftone dots combined with prussian-blue print on textured cotton paper",
-      "lighting": "soft daylight exposure",
-      "mood": "nostalgic and delicate",
+      "paletteLabel": "monochrome",
+      "style": "theatrical cel-shaded animation fused with silver-gelatin film noir",
+      "material": "flat cel shadows and clean linework combined with high-contrast black and white film grain",
+      "lighting": "low-key venetian-blind shadows",
+      "mood": "mysterious and moody",
       "source": "daily-web",
       "createdAt": "2027-01-01",
-      "recipe": "bold comic book art fused with sun-printed cyanotype, expressive ink outlines and halftone dots combined with prussian-blue print on textured cotton paper, soft daylight exposure, prussian blue and white palette (#C8282E, #4F86C6, #F7FBFF), nostalgic and delicate mood"
+      "recipe": "theatrical cel-shaded animation fused with silver-gelatin film noir, flat cel shadows and clean linework combined with high-contrast black and white film grain, low-key venetian-blind shadows, monochrome palette (#C8282E, #6E6E6E, #F2F2F2), mysterious and moody mood"
     },
     {
       "id": "fusion-2027-01-01-4",
-      "name": "Glass Liminal × Blue-Hour",
+      "name": "Glazed Archive × Blue-Hour",
       "pair": [
-        "Stained Glass",
-        "Liminal Space"
+        "Ceramic Glaze",
+        "Archive Junk-Journal"
       ],
       "accent": "Blue Hour Twilight",
       "shape": "trio",
-      "vibe": "Stained Glass × Liminal Space + Blue Hour Twilight: eerie and suspended mood",
+      "vibe": "Ceramic Glaze × Archive Junk-Journal + Blue Hour Twilight: personal and storied mood",
       "palette": [
-        "#9B111E",
-        "#0047AB",
-        "#FFBF00"
+        "#A8C3A0",
+        "#F5F0E1",
+        "#5B7F73"
       ],
-      "paletteLabel": "ruby, cobalt and amber",
-      "style": "leaded stained-glass mosaic fused with uncanny liminal architecture, touched by twilight blue-hour cinema",
-      "material": "translucent cathedral glass in dark lead, hushed empty expanses and muted carpet and deep cobalt air against warm amber windows",
+      "paletteLabel": "celadon and cream",
+      "style": "kiln-fired ceramic artistry fused with tactile archive keepsake collage, touched by twilight blue-hour cinema",
+      "material": "crackled celadon porcelain glaze, saved tickets, polaroids and masking tape and deep cobalt air against warm amber windows",
       "lighting": "cool blue-hour twilight with warm lamps",
-      "mood": "eerie and suspended",
+      "mood": "personal and storied",
       "source": "daily-web",
       "createdAt": "2027-01-01",
-      "recipe": "leaded stained-glass mosaic fused with uncanny liminal architecture, touched by twilight blue-hour cinema, translucent cathedral glass in dark lead, hushed empty expanses and muted carpet and deep cobalt air against warm amber windows, cool blue-hour twilight with warm lamps, ruby, cobalt and amber palette (#9B111E, #0047AB, #FFBF00), eerie and suspended mood"
+      "recipe": "kiln-fired ceramic artistry fused with tactile archive keepsake collage, touched by twilight blue-hour cinema, crackled celadon porcelain glaze, saved tickets, polaroids and masking tape and deep cobalt air against warm amber windows, cool blue-hour twilight with warm lamps, celadon and cream palette (#A8C3A0, #F5F0E1, #5B7F73), personal and storied mood"
     }
   ],
   "avoid": [
